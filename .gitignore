@@ -1,0 +1,19 @@
+# Build outputs & runtime artifacts
+*.o
+*.bak
+*~
+*.class
+backend/netscan
+backend/netscan.log
+backend/events.dat
+backend/eventshells/eventshell*
+
+# Exclude compiled 1999 frontend bytecode & third-party Swing/IBM runtime files
+frontend/
+
+# Local scratch notes
+Securityscanner.txt
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

@@ -1,0 +1,17 @@
+#!/bin/sh
+# (C) Patric de Waha 1998
+# This is an example eventshell script.. 
+#
+# Set the APP variable to the path of the application you want to run.
+# Don't forget that $1 is the IP in xxx.xxx.xxx.xxx format.
+# You can modify this script (and all the other scripts) so they fit to
+# your application's syntax.
+
+# This will simply write the IP address of the destination host to the console 
+
+# You should redirect appi output to null or whatever to avoid that it is
+# printed to the console.
+ 
+APPI=echo
+
+$APPI $1 > /dev/null

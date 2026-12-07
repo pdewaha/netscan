@@ -1,0 +1,23 @@
+#!/bin/sh
+clear 
+echo "------------------------------------------------------------------------------"
+echo "-                   Automated installing script  Ver 1.0                     -"    
+echo "------------------------------------------------------------------------------"
+echo "Entering sources directory"
+cd sources > /dev/null
+make touch
+echo "Calling make: "
+make 
+cd .. > /dev/null
+
+echo -e "\n!! Netscan compiled !!"  
+echo -e "\nInstalling shell scripts from template ""docs/examples/eventshell.example"""
+
+for I in `seq 1 20`
+do 
+ cp ./docs/examples/eventshell.example ./eventshells/eventshell$I > /dev/null
+done
+
+echo -e "Installing event descriptions from template ""docs/examples/events.dat.example""\n"
+ cp ./docs/examples/events.dat.example ./events.dat > /dev/null
+echo "Installation finished -- Don't forget to review configuration files"
