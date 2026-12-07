@@ -8,8 +8,13 @@ backend/netscan.log
 backend/events.dat
 backend/eventshells/eventshell*
 
-# Exclude compiled 1999 frontend bytecode & third-party Swing/IBM runtime files
-frontend/
+# Exclude compiled 1999 frontend bytecode, third-party Swing/IBM runtime files, and local prefs
+frontend/com/
+frontend/netscan/
+frontend/cspref.dat
+frontend/example.db
+frontend/readme.txt
+frontend/start.bat
 
 # Local scratch notes
 Securityscanner.txt

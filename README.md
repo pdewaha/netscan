@@ -5,7 +5,7 @@
 
 **Netscan** was a two-part client/server network discovery and pluggable probe/event runner from the dial-up era:
 - **Backend (`backend/`)**: A Linux C++ daemon that could run on a remote host, scan IP ranges, inspect services, and trigger configurable shell-based event scripts (`eventshells/`).
-- **Frontend (not included in source form)**: Originally a Java Swing GUI client used to steer the backend over TCP and view discovery maps and host details. Only the C++ backend source code is published here.
+- **Frontend (`frontend/src/Netscan/`)**: A Java AWT/Swing GUI client (originally built in 1998–1999 with IBM VisualAge for Java and early Swing `com.sun.java.swing`) used to steer the backend over TCP and view discovery maps, host details, and scheduled events. *(Recovered via CFR decompilation from the original 1999 `.class` bytecode.)*
 
 ---
 
